@@ -44,7 +44,7 @@
 | body            | string        | not null                      |
 | upvote_count    | integer       | not null                      |
 | downvote_count  | integer       | not null.                     |
-| parent_id       | integer       | not null, indexed, foreign key|
+| parent_id       | integer       | indexed, foreign key.         |
 | video_id        | integer       | not null, indexed, foreign key| 
 | author_id       | integer       | not null, indexed, foreign key|
 | created_at      | datetime      | not null                      |

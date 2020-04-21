@@ -42,6 +42,8 @@
 | -------------   |:-------------:| -----:                        |
 | id              | integer       | not null, primary key         |
 | body            | string        | not null                      |
+| upvote_count    | integer       | not null                      |
+| downvote_count  | integer       | not null.                     |
 | parent_id       | integer       | not null, indexed, unique     |
 | video_id        | integer       | not null, unique              |
 | author_id       | integer       | not null, indexed, foreign key|

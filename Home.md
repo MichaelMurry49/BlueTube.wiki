@@ -23,6 +23,8 @@
 | -------------   |:-------------:| -----:                        |
 | id              | integer       | not null, primary key         |
 | view_count      | integer       | not null                      |
+| like_count      | integer       | not null                      |
+| dislike_count   | integer       | not null                      |
 | title           | string        | not null                      |
 | discription     | string        | not null                      |
 | url             | string        | not null, unique              |

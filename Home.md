@@ -26,7 +26,8 @@
 | like_count      | integer       | not null                      |
 | dislike_count   | integer       | not null                      |
 | title           | string        | not null                      |
-| discription     | string        | not null                      |
+| description     | string        |                               |
+| video_file      | string        | not null                      | 
 | url             | string        | not null, unique              |
 | author_id       | integer       | not null, indexed, foreign key|
 | created_at      | datetime      | not null                      |

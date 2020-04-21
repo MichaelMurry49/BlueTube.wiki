@@ -44,8 +44,8 @@
 | body            | string        | not null                      |
 | upvote_count    | integer       | not null                      |
 | downvote_count  | integer       | not null.                     |
-| parent_id       | integer       | not null, indexed, unique     |
-| video_id        | integer       | not null, unique              |
+| parent_id       | integer       | not null, indexed, foreign key|
+| video_id        | integer       | not null, indexed, foreign key| 
 | author_id       | integer       | not null, indexed, foreign key|
 | created_at      | datetime      | not null                      |
 | updated_at      | datetime      | not null                      |
@@ -63,7 +63,7 @@
 | column name     |  data type    | details  |
 | -------------   |:-------------:| -----:|
 | id              | integer       | not null, primary key |
-| video_id        | integer       | not null, unique |
+| video_id        | integer       | not null, indexed, foreign key|
 | liker_id        | integer       | not null, indexed, foreign key|
 | positive_like   | boolean       | not null |
 | created_at      | datetime      | not null |
@@ -80,7 +80,7 @@
 | column name     |  data type    | details  |
 | -------------   |:-------------:| -----:|
 | id              | integeger     | not null, primary key |
-| comment_id      | string        | not null, unique |
+| comment_id      | string        | not null, indexed, foreign key|
 | voter_id        | string        | not null, indexed, foreign key|
 | positive_vote   | boolean       | not null |
 | created_at      | datetime      | not null |

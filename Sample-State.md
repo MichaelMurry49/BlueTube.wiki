@@ -6,13 +6,13 @@
             3: {
                 id: 3,
                 username: 'bluebird34',
-                email: 'bluebird34@blue.com
+                email: 'bluebird34@blue.com,
                 videos: [1, 5, 10]
             },
             4: {
                 id: 4,
                 username: 'hairbrush92',
-                email: 'hairbrush92@whereismyhairbrush.com'
+                email: 'hairbrush92@whereismyhairbrush.com',
                 videos: [3, 8]
             },
              11: {

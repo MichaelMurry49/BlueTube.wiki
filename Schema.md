@@ -76,14 +76,14 @@
 - index on video_id
 
 
-# upvotes
+# votes
 
 | column name     |  data type    | details  |
 | -------------   |:-------------:| -----:|
 | id              | integeger     | not null, primary key |
 | comment_id      | string        | not null, indexed, foreign key|
 | voter_id        | string        | not null, indexed, foreign key|
-| positive_vote   | boolean       | not null |
+| upvote          | boolean       | not null |
 | created_at      | datetime      | not null |
 | updated_at      | datetime      | not null |
 

@@ -1,10 +1,12 @@
  - 'Root'
     - 'App'
+         - 'NavBar'
          - 'SideBar'
          - 'MainContent'
 
 - '/'
     - 'Search Bar'
+    - 'NavBar'
     - 'VideoComponent'
     - 'SideMenu'
     - 'CategoryComponent'

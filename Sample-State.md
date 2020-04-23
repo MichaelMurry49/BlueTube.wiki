@@ -70,7 +70,7 @@
                 positive_like: false
             }
         }
-        upvotes: {
+        votes: {
             2: {
                 id: 2,
                 commentId: 2,

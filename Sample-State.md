@@ -53,7 +53,6 @@
                 likeCount: 213,
                 dislikeCount: 13,
                 userId: 11,
-                postId: 4
             }
         },
         likes: {

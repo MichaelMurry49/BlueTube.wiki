@@ -1,25 +1,25 @@
- - 'Root'
-    - 'App'
-         - 'NavBar'
-         - 'SideBar'
-         - 'MainContent'
+ - `Root`
+    - `App`
+         - `NavBar`
+         - `SideBar`
+         - `MainContent`
 
-- '/'
-    - 'Search Bar'
-    - 'NavBar'
-    - 'CategoryIndex'
-    - 'SideMenu'
-    - 'CategoryComponent'
-- '/signin'
-    - 'SessionForm'
-- '/signup'
-    - 'SessionForm'
-- '/watch/:id'
-    - 'VideoComponent'
-    - 'CommentComponent'
-    - 'VideoSidePannel'
-- '/user/:username'
-    - 'NavBar'
-    - 'SideMenu'
-    - 'CategoryComponent'
-    - 'VideoComponent'
+- `/`
+    - `Search Bar`
+    - `NavBar`
+    - `CategoryIndex`
+    - `SideMenu`
+    - `CategoryComponent`
+- `/signin`
+    - `SessionForm`
+- `/signup`
+    - `SessionForm`
+- `/watch/:id`
+    - `VideoComponent`
+    - `CommentComponent`
+    - `VideoSidePannel`
+- `/user/:username`
+    - `NavBar`
+    - `SideMenu`
+    - `CategoryComponent`
+    - `VideoComponent`

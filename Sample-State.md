@@ -47,9 +47,9 @@
             2: {
                 id: 2,
                 title: 'Lions in the wild',
-                discription: 'Cool video of Lions hunting Gazelle in the wild',
+                description: 'Cool video of Lions hunting Gazelle in the wild',
                 viewCount: 2841,
-                video_file: 'lions.mov',
+                videoUrl: 'siteUrlTBD',
                 likeCount: 213,
                 dislikeCount: 13,
                 userId: 11,
@@ -60,13 +60,13 @@
                 id: 8,
                 videoId: 2,
                 likerId: 3,
-                positive_like: true
+                positiveLike: true
             },
             14: {
                 id: 14,
                 videoId: 2,
                 likerId: 4,
-                positive_like: false
+                positiveLike: false
             }
         }
         votes: {

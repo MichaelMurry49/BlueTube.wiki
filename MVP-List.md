@@ -1,3 +1,6 @@
+- Production README
+- Host on Heroku
+- User Auth
 - Video upload and playback
 - Likes/dislikes for videos
 - Comments

@@ -26,12 +26,12 @@
 # 6 Search
  - Users can search for videos based on title and description
 
-#7 Production README
+# 7 Production README
 
-#8 Bonus: Number of plays
+# 8 Bonus: Number of plays
  - Videos would track how many times they have been watched
 
-#9 Bonus: Upvotes/downvotes for comments
+# 9 Bonus: Upvotes/downvotes for comments
  - Users would be able to upvote or downvote a comment
  - Upvotes and down votes would be displayed as counter values
  - Upvotes and downvotes would have the same toggle behavior as video likes

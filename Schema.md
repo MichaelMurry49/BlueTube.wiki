@@ -37,13 +37,13 @@
 
 | column name     |  data type    | details                       |
 | -------------   |:-------------:| -----:                        |
-| id              | integer       | not null, primary key         |
-| body            | string        | not null                      |
-| parent_id       | integer       | indexed, foreign key.         |
-| video_id        | integer       | not null, indexed, foreign key| 
-| author_id       | integer       | not null, indexed, foreign key|
-| created_at      | datetime      | not null                      |
-| updated_at      | datetime      | not null                      |
+| `id`              | integer       | not null, primary key         |
+| `body`            | string        | not null                      |
+| `parent_id`       | integer       | indexed, foreign key.         |
+| `video_id`        | integer       | not null, indexed, foreign key| 
+| `author_id`       | integer       | not null, indexed, foreign key|
+| `created_at`      | datetime      | not null                      |
+| `updated_at`      | datetime      | not null                      |
 
 - `parent_id` references `comments`
 - `video_id` references `videos`

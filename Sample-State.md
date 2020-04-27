@@ -21,7 +21,7 @@
                                         videos: [2]
                                     }
                             },
-                    comments: {
+                  comments: {
                                 2: {
                                         id: 2,
                                         body: 'Who wants to go to the zoo?',
@@ -53,7 +53,7 @@
                                         userId: 11,
                                     }
                             },
-                    likes: {
+                     likes: {
                                 8: {
                                         id: 8,
                                         videoId: 2,
@@ -67,7 +67,7 @@
                                         positiveLike: false
                                     }
                             }
-                    votes: {
+                     votes: {
                                 2: {
                                         id: 2,
                                         commentId: 2,

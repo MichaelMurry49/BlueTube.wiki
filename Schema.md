@@ -1,36 +1,36 @@
 # BlueTube
 
-# users
+# `users`
 
 | column name     |  data type    | details  |
 | -------------   |:-------------:| -----:|
-| id              | integeger     | not null, primary key |
-| username        | string        | not null, indexed, unique |
-| email           | string        | not null, indexed, unique |
-| password_digest | string        | not null |
-| session_token   | string        | not null, indexed, unique |
-| created_at      | datetime      | not null |
-| updated_at      | datetime      | not null |
+| `id`              | integeger     | not null, primary key |
+| `username`        | string        | not null, indexed, unique |
+| `email`           | string        | not null, indexed, unique |
+| `password_digest` | string        | not null |
+| `session_token`   | string        | not null, indexed, unique |
+| `created_at`      | datetime      | not null |
+| `updated_at`      | datetime      | not null |
 
-- index on username, unique: true
-- index on email, unique: true
-- index on session_token, unique: true
+- index on `username`, unique: `true`
+- index on `email`, unique: `true`
+- index on `session_token`, unique: `true`
 
 
-# videos
+# `videos`
 
 | column name     |  data type    | details                       |
 | -------------   |:-------------:| -----:                        |
-| id              | integer       | not null, primary key         |
-| view_count      | integer       | not null                      |
-| title           | string        | not null                      |
-| description     | string        |                               |
-| author_id       | integer       | not null, indexed, foreign key|
-| created_at      | datetime      | not null                      |
-| updated_at      | datetime      | not null                      |
+| `id`              | integer       | not null, primary key         |
+| `view_count`      | integer       | not null                      |
+| `title`           | string        | not null                      |
+| `description`     | string        |                               |
+| `author_id`       | integer       | not null, indexed, foreign key|
+| `created_at`      | datetime      | not null                      |
+| `updated_at`      | datetime      | not null                      |
 
-- author_id references users
-- index on author_id
+- `author_id` references users
+- index on `author_id`
 
 
 # comments
@@ -45,43 +45,43 @@
 | created_at      | datetime      | not null                      |
 | updated_at      | datetime      | not null                      |
 
-- parent_id references comments
-- video_id references videos
-- author_id references users
-- index on comment_id
-- index on video_id
-- index on author_id
+- `parent_id` references `comments`
+- `video_id` references `videos`
+- `author_id` references `users`
+- index on `comment_id`
+- index on `video_id`
+- index on `author_id`
 
 
-# likes
-
-| column name     |  data type    | details  |
-| -------------   |:-------------:| -----:|
-| id              | integer       | not null, primary key |
-| video_id        | integer       | not null, indexed, foreign key|
-| liker_id        | integer       | not null, indexed, foreign key|
-| positive_like   | boolean       | not null |
-| created_at      | datetime      | not null |
-| updated_at      | datetime      | not null |
-
-- liker_id references users
-- video_id references videos
-- index on liker_id
-- index on video_id
-
-
-# votes
+# `likes`
 
 | column name     |  data type    | details  |
 | -------------   |:-------------:| -----:|
-| id              | integeger     | not null, primary key |
-| comment_id      | string        | not null, indexed, foreign key|
-| voter_id        | string        | not null, indexed, foreign key|
-| upvote          | boolean       | not null |
-| created_at      | datetime      | not null |
-| updated_at      | datetime      | not null |
+| `id`              | integer       | not null, primary key |
+| `video_id`        | integer       | not null, indexed, foreign key|
+| `liker_id`        | integer       | not null, indexed, foreign key|
+| `positive_like`   | boolean       | not null |
+| `created_at`      | datetime      | not null |
+| `updated_at`      | datetime      | not null |
 
-- voter_id references users
-- comment_id references comments
-- index on voter_id
-- index on comment_id
+- `liker_id` references users
+- `video_id` references videos
+- index on `liker_id`
+- index on `video_id`
+
+
+# `votes`
+
+| column name     |  data type    | details  |
+| -------------   |:-------------:| -----:|
+| `id`              | integeger     | not null, primary key |
+| `comment_id`      | string        | not null, indexed, foreign key|
+| `voter_id`        | string        | not null, indexed, foreign key|
+| `upvote`          | boolean       | not null |
+| `created_at`      | datetime      | not null |
+| `updated_at`      | datetime      | not null |
+
+- `voter_id` references `users`
+- `comment_id` references `comments`
+- index on `voter_id`
+- index on `comment_id`

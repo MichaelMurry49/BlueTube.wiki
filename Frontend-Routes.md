@@ -5,7 +5,7 @@
          - `MainContent`
 
 - `/`
-    - `Search Bar`
+    - `SearchBar`
     - `NavBar`
     - `CategoryIndex`
     - `SideMenu`

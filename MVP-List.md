@@ -20,7 +20,7 @@
  - Users can edit and delete comments
 # 6 Search
  - Users can search for videos based on title and description
-#7 Production README (0.5 days)
+#7 Production README
 #8 Bonus: Number of plays
  - Videos would track how many times they have been watched
 #9 Bonus: Upvotes/downvotes for comments

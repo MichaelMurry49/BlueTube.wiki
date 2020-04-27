@@ -23,3 +23,5 @@
     - `SideMenu`
     - `CategoryComponent`
     - `VideoComponent`
+- `/results`
+    - `SearchComponent`

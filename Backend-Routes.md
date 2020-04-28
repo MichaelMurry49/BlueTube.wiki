@@ -20,8 +20,10 @@
 ## likes
   - `POST` `/api/videos/:video_id/likes` - Like/dislike a video
   - `DELETE` `/api/likes/:like_id` - Remove like/dislike
+  - `PATCH' `/api/likes/:like_id` - Edit like status (positive negative)
 
 ## votes
- - `POST` `/api/comments/:comment_id/upvotes` - Upvote/downvote a comment
- - `DELETE` `/api/upvotes/:upvote_id` - Remove upvote/downvote
+ - `POST` `/api/comments/:comment_id/votes` - Upvote/downvote a comment
+ - `DELETE` `/api/votes/:vote_id` - Remove upvote/downvote
+ - `PATCH`- `/api/votes/:vote_id` - Edit vote status status (positive negative)
 

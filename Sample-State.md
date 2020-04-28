@@ -76,6 +76,10 @@
                                     }
                             }
 
-                    }
+              }
+      errors: {
+                    VideoPage: ["Video does not exist"]
+                    SignIn: ["Wrong username and password combination]
+              }
 }
 ```

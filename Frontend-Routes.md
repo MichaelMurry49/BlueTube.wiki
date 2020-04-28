@@ -17,7 +17,7 @@
 - `/watch/:id`
     - `VideoComponent`
     - `CommentComponent`
-    - `VideoSidePannel`
+    - `VideoSidePanel`
 - `/user/:username`
     - `NavBar`
     - `SideMenu`

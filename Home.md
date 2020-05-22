@@ -2,7 +2,7 @@ Welcome to Bluetube wiki.
 
 # BlueTube Design Documents
 
-[BlueTube site]() This link does not exist yet
+[BlueTube site](https://blue-tube.herokuapp.com/) 
 
 + [MVP List](MVP-List)
 + [Schema](schema)
